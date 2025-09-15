@@ -1,6 +1,12 @@
-:tocdepth: 1
+############################################################
+Auxiliary Telescope Polycold chiller maintenance procedures.
+############################################################
 
-.. sectnum::
+.. abstract::
+
+   The Polycold chiller in the AuxTel dome needs to be recharged periodically (approximately once a year) to keep the coolant pressures high enough.  This technote describes the procedure.
+
+
 
 .. Metadata such as the title, authors, and description are set in metadata.yaml
 
@@ -193,10 +199,34 @@ Internal absorber swap details from Polycold manual (link available below):
     .. figure:: /_static/Polycold_Manual_65.png		
 
 
+Changing the external absorber
+========================================
+
+In addition to the internal absorber, there is another external one mounted on the wall, behind the Polycold compressor.
+As with the internal absorber, it needs to be changed out about once per year.
+It is assumed that the new external absorber is filled with PT-30; it should be indicated in the package.
+To change it, follow this procedure below:
+
+#. Turn off the Polycold compressor.
+#. The external absorber (see Figure 15) is connected on one of its ends to the supply line of the Polycold compressor.
+   Disconnect that end with the right keys. 
+   Exercise the same precautions as outlined earlier in the procedure.
+#. Disconnect the other end, which is inmediately above the absorber.
+#. Once disconnected for both ends, it needs to be unmounted from the wall.
+   While supporting the absorber with one hand, use a wrench to unfasten the nuts that secure it to the wall bracket (see Figure 15).
+#. Secure the new absorber to the wall bracket with one hand while tightening the nuts with the other. 
+   Ensure the unit is properly mounted.
+#. Connect both ends of the new absorber using the appropriate wrenches. 
+   Ensure all connections are secure.
+#. Turn on the Polycold compressor.
+
+.. figure:: /_static/External_absorber.JPG
+
+Figure 15: External absorber. Highlighted in red is the nut that needs to be detached to extract it.
+
 Polycold manual
 ========================================
 
 The Polycold manual is available at:
 
 https://www.apo.nmsu.edu/arc35m/Instruments/ARCTIC/Development/ImagerPDR/BrooksPCCmanual.pdf
-

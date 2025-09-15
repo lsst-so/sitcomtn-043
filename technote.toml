@@ -1,0 +1,24 @@
+[technote]
+id = "SITCOMTN-043"
+series_id = "SITCOMTN"
+canonical_url = "https://sitcomtn-043.lsst.io/"
+github_url = "https://github.com/lsst-sitcom/sitcomtn-043"
+github_default_branch = "main"
+organization.name = "Vera C. Rubin Observatory"
+organization.ror = "https://ror.org/048g3cy84"
+license.id = "CC-BY-4.0"
+[[technote.authors]]
+name = {given = "Craig S.", family = "Lage"}
+internal_id = "lagecs"
+orcid = "https://orcid.org/0000-0002-9601-345X"
+[[technote.authors.affiliations]]
+name = "University of California, Davis"
+internal_id = "UCDavis"
+ror = "https://ror.org/05rrcem69"
+[[technote.authors]]
+internal_id = "gomezm"
+name = {given = "Manuel", family = "Gomez Jimenez"}
+[[technote.authors.affiliations]]
+name = "NSF NOIRLab"
+internal_id = "NOIRLabC"
+address = "Casilla 603, La Serena, Chile"
