@@ -2,22 +2,13 @@
 Auxiliary Telescope Polycold chiller maintenance procedures.
 ############################################################
 
-.. abstract::
-
-   The Polycold chiller in the AuxTel dome needs to be recharged periodically (approximately once a year) to keep the coolant pressures high enough.  This technote describes the procedure.
-
-
-
-.. Metadata such as the title, authors, and description are set in metadata.yaml
-
-
 
 Abstract
 ===========================================================
 
 The Polycold chiller in the AuxTel dome needs to be recharged periodically (approximately once a year) to keep the coolant pressures high enough.  This technote describes the procedure.
 
-In addition, the internal absorber in the chiller compressor needs to be changed out approximately once per year.  This technote also documents that procedure.
+In addition, both the internal absorber in the chiller compressor and the external absorber need to be changed out approximately once per year.  This technote also documents those procedures.
 
 Introduction
 ===========================================================
@@ -222,7 +213,7 @@ To change it, follow this procedure below:
 
 .. figure:: /_static/External_absorber.JPG
 
-Figure 15: External absorber. Highlighted in red is the nut that needs to be detached to extract it.
+Figure 15: External absorber, mounted on the wall behind the Polycold compressor.
 
 Polycold manual
 ========================================
